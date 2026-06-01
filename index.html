@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Maré Coffee</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600&family=Sacramento&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="coffee-fill" aria-hidden="true">
+    <div class="coffee-surface"></div>
+    <div class="steam steam-one"></div>
+    <div class="steam steam-two"></div>
+    <div class="steam steam-three"></div>
+  </div>
+
+  <div class="grain" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <nav class="nav">
+      <a href="#home" class="brand"><span class="brand-mark">✦</span><span>maré coffee</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li><li><a href="#menu">Menu</a></li><li><a href="#services">Services</a></li><li><a href="#location">Location</a></li>
+      </ul>
+      <a href="#contact" class="nav-button">Order Online</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero reveal" id="home">
+      <div class="hero-copy">
+        <p class="script">Slow mornings, warm cups</p>
+        <h1>Coffee made to feel like home.</h1>
+        <p class="hero-text">A cozy neighborhood coffee place serving handcrafted drinks, soft pastries, and quiet moments worth staying for.</p>
+        <div class="hero-actions"><a href="#menu" class="btn primary">View Menu</a><a href="#location" class="btn ghost">Find Us</a></div>
+      </div>
+      <div class="hero-visual" aria-label="Coffee shop image collage">
+        <div class="photo-card photo-main"><img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=1200&q=80" alt="Warm coffee shop counter" /></div>
+        <div class="photo-card photo-small"><img src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?auto=format&fit=crop&w=800&q=80" alt="Latte art in a cup" /></div>
+      </div>
+    </section>
+
+    <section class="intro reveal"><p class="eyebrow">Our little ritual</p><h2>Fresh espresso, real ingredients, and a space that feels calm from the moment you walk in.</h2></section>
+
+    <section class="menu-section" id="menu">
+      <div class="section-heading reveal"><p class="eyebrow">Menu</p><h2>Favorites from the bar</h2></div>
+      <div class="filter-bar reveal"><button class="filter-btn active" data-filter="all">All</button><button class="filter-btn" data-filter="hot">Hot Coffee</button><button class="filter-btn" data-filter="cold">Iced</button><button class="filter-btn" data-filter="sweet">Sweet</button><button class="filter-btn" data-filter="food">Pastries</button></div>
+      <div class="menu-grid">
+        <article class="menu-card reveal" data-category="hot sweet"><img src="https://images.unsplash.com/photo-1570968915860-54d5c301fa9f?auto=format&fit=crop&w=800&q=80" alt="Caramel latte" /><div><h3>Caramel Cloud Latte</h3><p>Espresso, steamed milk, caramel, and a soft vanilla finish.</p><span>$4.75</span></div></article>
+        <article class="menu-card reveal" data-category="cold sweet"><img src="https://images.unsplash.com/photo-1517701604599-bb29b565090c?auto=format&fit=crop&w=800&q=80" alt="Iced coffee" /><div><h3>Brown Sugar Iced Coffee</h3><p>Cold coffee shaken with brown sugar syrup and cream.</p><span>$4.25</span></div></article>
+        <article class="menu-card reveal" data-category="hot"><img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=800&q=80" alt="Cappuccino" /><div><h3>Classic Cappuccino</h3><p>Rich espresso with velvety foam and a cocoa dusting.</p><span>$3.95</span></div></article>
+        <article class="menu-card reveal" data-category="cold sweet"><img src="https://images.unsplash.com/photo-1572490122747-3968b75cc699?auto=format&fit=crop&w=800&q=80" alt="Frappe drink" /><div><h3>Mocha Frappe</h3><p>Blended mocha, coffee, milk, and whipped cream.</p><span>$5.25</span></div></article>
+        <article class="menu-card reveal" data-category="food sweet"><img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=800&q=80" alt="Croissant" /><div><h3>Butter Croissant</h3><p>Flaky, warm, and served fresh every morning.</p><span>$3.50</span></div></article>
+        <article class="menu-card reveal" data-category="food"><img src="https://images.unsplash.com/photo-1608198093002-ad4e005484ec?auto=format&fit=crop&w=800&q=80" alt="Pastries" /><div><h3>Daily Pastry Box</h3><p>A rotating selection of baked goods from our kitchen.</p><span>From $2.75</span></div></article>
+      </div>
+    </section>
+
+    <section class="services-section" id="services"><div class="section-heading reveal"><p class="eyebrow">Services</p><h2>More than a quick coffee stop</h2></div><div class="services-grid"><article class="service-card reveal"><span>01</span><h3>Dine In</h3><p>Soft seating, warm lighting, and tables that make you stay a little longer.</p></article><article class="service-card reveal"><span>02</span><h3>Take Away</h3><p>Order your favorite drink and pastries to go when your day is moving fast.</p></article><article class="service-card reveal"><span>03</span><h3>Catering</h3><p>Coffee boxes, pastries, and simple setups for meetings, brunches, and small events.</p></article></div></section>
+
+    <section class="location-section reveal" id="location"><div class="location-image"><img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=1200&q=80" alt="Coffee shop interior" /></div><div class="location-copy"><p class="eyebrow">Location</p><h2>Find your corner table.</h2><p>123 Coffee Lane<br />Houston, TX 77002</p><p>Monday – Saturday: 7:00 AM – 7:00 PM<br />Sunday: 8:00 AM – 4:00 PM</p><a href="https://maps.google.com" target="_blank" rel="noopener" class="btn primary">Get Directions</a></div></section>
+    <section class="contact-section reveal" id="contact"><p class="script">Come for the coffee, stay for the feeling.</p><h2>Ready for your next cup?</h2><p>Call us at (555) 123-4567 or visit us in store.</p></section>
+  </main>
+  <footer><p>© <span id="year"></span> Maré Coffee. Crafted with warmth.</p></footer>
+  <script src="script.js"></script>
+</body>
+</html>
